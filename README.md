@@ -1,197 +1,178 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Jorge%20Navarro&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20%7C%20Backend%20%7C%20Systems%20%7C%20Tec%20MTY&descAlignY=58&descSize=17"/>
-
-<h1 align="center"> 👋 ¡Bienvenido a mi perfil!</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Jorge%20Navarro&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Embedded%20Systems%20%7C%20Backend%20%7C%20Full%20Stack&descAlignY=58&descSize=17" alt="Jorge Navarro: Embedded Systems, Backend, Full Stack"/>
 
 <p align="center">
-  <a href="https://github.com/jorgenavarro13/jorgenavarro13/"><img src="https://readme-typing-svg.herokuapp.com/?font=Time+New+Roman&color=cyan&size=35&center=true&vCenter=true&width=750&height=100&lines=CS+Student+at+Tec+MTY+&hearts;++;Active+Learner/Researcher,;Love+to+learn+new+stuffs..;ICPC;%3C3"></a>
+  <img src="https://readme-typing-svg.demolab.com/?font=Times+New+Roman&color=00BFFF&size=35&center=true&vCenter=true&width=750&height=80&lines=CS+Student+at+Tec+MTY+%E2%99%A5;Active+Learner+and+Researcher;Love+to+learn+new+stuff...;ICPC;%3C3" alt="CS Student at Tec MTY. Active learner and researcher. Love to learn new stuff. ICPC."/>
 </p>
-
-<h4 align="center">
-    <b><a href="https://github.com/jorgenavarro13?tab=repositories">Mis Proyectos</a></b>
-    •
-    <b><a href="#tech-stack">Skills & Stack</a></b>
-    •
-    <b><a href="https://www.linkedin.com/in/jorge-arturo-montiel-navarro">LinkedIn</a></b>
-    •
-    <a href="mailto:jorge.85navarro@gmail.com">Email</a>
-</h4>
-
----
-
-## 🚀 Introducción
-
-Soy un desarrollador fullstack enfocado en **Desarrollo Web**, **Backend** y **Sistemas Embebidos**. Me apasiona construir soluciones eficientes y escalables, desde interfaces modernas con **React** y **TailwindCSS**, hasta sistemas embebidos en **C++** y arquitecturas backend con **Node.js**.
-
-Actualmente ampliando mis habilidades en desarrollo de backend, cloud, CI/CD y desarrollo de software con prácticas profesionales en la industria.
-
-Me encanta la programación competitiva y en general programar, si algún día quieres hablar de algo relacionado a eso, o simplemente quieres platicar, no dudes en contactarme. :)
-
----
-
-## 💼 Full-Tim Software Engineer @ John Deere
-
-<p>
-  <img src="https://img.shields.io/badge/John_Deere-367C2B?style=for-the-badge&logo=john-deere&logoColor=white" alt="John Deere"/>
-  <img src="https://img.shields.io/badge/Tec_de_Monterrey-003DA5?style=for-the-badge&logo=academia&logoColor=white" alt="Tec MTY"/>
-</p>
-
----
-
-## 🛠 Tech Stack <a name="tech-stack"></a>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,nodejs,express,py,cpp,cs,html,css,mysql,postgres,git,github,linux,arduino,jenkins&perline=10" />
+  <b><a href="https://jorgenavarro13.github.io/JorgeNavarro_portafolio/">Portfolio</a></b>
+  •
+  <b><a href="https://www.linkedin.com/in/jorge-arturo-montiel-navarro">LinkedIn</a></b>
+  •
+  <b><a href="mailto:jorge.85navarro@gmail.com">Email</a></b>
 </p>
 
-### Lenguajes
+## 👋 Hi, I'm Jorge
+
+I'm a **Software Engineer at John Deere** and a **Computer Science student at Tecnológico de Monterrey** (class of 2028). I work across embedded systems and the web, from C++ on microcontrollers to APIs and React dashboards.
 
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/John_Deere-367C2B?style=for-the-badge&logo=johndeere&logoColor=white" alt="John Deere"/>
+  <img src="https://img.shields.io/badge/Tec_de_Monterrey-003DA5?style=for-the-badge" alt="Tec de Monterrey"/>
+  <img src="https://img.shields.io/badge/ICPC-F2A900?style=for-the-badge" alt="ICPC"/>
+  <img src="https://img.shields.io/badge/LARC_2025-6A1B9A?style=for-the-badge" alt="LARC 2025"/>
 </p>
 
-### Frontend
+- 🤖 Competed in the **Latin American Robotics Competition (LARC) 2025**
+- 🧠 Competitive programmer and **ICPC** participant
+- 🎓 **Líderes del Mañana** full-tuition scholar
+
+## 💼 Full-Time Software Engineer @ John Deere
 
 <p>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
-  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="TailwindCSS"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white" alt="Qt"/>
+  <img src="https://img.shields.io/badge/CAN_bus-555555?style=flat-square" alt="CAN bus"/>
+  <img src="https://img.shields.io/badge/MATLAB%2FSimulink-0076A8?style=flat-square" alt="MATLAB/Simulink"/>
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins"/>
+  <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white" alt="CMake"/>
 </p>
 
-### Backend & Bases de Datos
+Full-time since December 2026, after a 10-month internship where I:
+
+- Developed operator-facing applications in **C++ and Qt**
+- Diagnosed embedded controllers using **CAN bus** analysis
+- Created **MATLAB/Simulink** test harnesses to validate models
+- Worked with **Jenkins** CI/CD pipelines, **CMake** and unit and integration tests
+
+## ⭐ Featured Projects
+
+### 🧸 Sonrisas Asistencia: attendance for a childcare foundation
+Android app and API for staff attendance, shifts and leave requests, built as a team for Fundación Sonrisas de Cristal. I was the main backend contributor, covering login, access control, rate limiting and CI, and connected the app to the API.
 
 <p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/>
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"/>
 </p>
-
-### Dominio Especializado
 
 <p>
-  <img src="https://img.shields.io/badge/OT_Cybersecurity-CC0000?style=for-the-badge&logo=hackthebox&logoColor=white" alt="OT Cybersecurity"/>
-  <img src="https://img.shields.io/badge/IoT-C%2B%2B_Hardware-00599C?style=for-the-badge&logo=arduino&logoColor=white" alt="IoT"/>
-  <img src="https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="REST APIs"/>
+  <a href="https://github.com/MovilesTC2007/sonrisas-asistencia-android"><img src="https://img.shields.io/badge/Android_app-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android app"/></a>
+  <a href="https://github.com/MovilesTC2007/sonrisas-cristal-backend"><img src="https://img.shields.io/badge/Backend-181717?style=for-the-badge&logo=github&logoColor=white" alt="Backend"/></a>
 </p>
 
-### Herramientas
+### 🚜 Multi-Agent Harvest Simulation
+Simulates harvesters and grain carts coordinating in a shared field. Team course project with John Deere as industry partner. I led the web dashboard, wrote its HTTP and Server-Sent Events API, and built the Unity grid and camera logic.
 
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins"/>
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB"/>
-  <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="GitHub Pages"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-181717?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Starlette-009688?style=flat-square" alt="Starlette"/>
+  <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity"/>
+  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square" alt="C#"/>
 </p>
 
----
-
-## ⭐ Proyectos Destacados
+<p>
+  <a href="https://jorgenavarro13.github.io/John-Deere-MultiAgents-Website/"><img src="https://img.shields.io/badge/Live_site-0A7EA4?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live site"/></a>
+  <a href="https://github.com/jorgenavarro13/John-Deere-MultiAgents-Website"><img src="https://img.shields.io/badge/Website_repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Website repo"/></a>
+</p>
 
 ### 🔐 Rockwell OT Cybersecurity Platform
-> Dashboard de ciberseguridad para entornos industriales (OT/ICS) — Proyecto de Construcción de Software FJ2026
+Web platform that teaches industrial cybersecurity through a game, with a leaderboard, an admin panel and secure login (JWT and Argon2). Course project for a Rockwell Automation challenge.
 
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OT_Security-CC0000?style=flat-square&logo=hackthebox&logoColor=white"/>
-  <img src="https://img.shields.io/github/last-commit/jorgenavarro13/rockwell_ot_cybersecurity_frontend?style=flat-square"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/AWS_S3-569A31?style=flat-square" alt="AWS S3"/>
 </p>
-
-[![Frontend](https://img.shields.io/badge/Frontend_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jorgenavarro13/rockwell_ot_cybersecurity_frontend)
-[![Backend](https://img.shields.io/badge/Backend_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jorgenavarro13/rockwell_ot_cybersecurity_backend)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://jorgenavarro13.github.io/rockwell_ot_cybersecurity_frontend/)
-
----
-
-### 🤖 Sentinel — HackMTY 2025
-> Backend para hackathon, solución con Python y TypeScript
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hackathon-HackMTY_2025-orange?style=flat-square"/>
+  <a href="https://jorgenavarro13.github.io/rockwell_ot_cybersecurity_frontend/"><img src="https://img.shields.io/badge/Live_demo-0A7EA4?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live demo"/></a>
+  <a href="https://github.com/jorgenavarro13/rockwell_ot_cybersecurity_frontend"><img src="https://img.shields.io/badge/Frontend-181717?style=for-the-badge&logo=github&logoColor=white" alt="Frontend"/></a>
+  <a href="https://github.com/jorgenavarro13/rockwell_ot_cybersecurity_backend"><img src="https://img.shields.io/badge/Backend-181717?style=for-the-badge&logo=github&logoColor=white" alt="Backend"/></a>
 </p>
 
-[![Backend Sentinel](https://img.shields.io/badge/Back_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jorgenavarro13/back_HackMTY25)
+### ⚙️ More work
 
----
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [RAMC](https://github.com/jorgenavarro13/MPC_Computing) | Private resource matching with secure multiparty computation, built with Ximena Villarreal on webSPDZ | WebAssembly, JavaScript |
+| [Automaton language](https://github.com/jorgenavarro13/SP1_ImpSW) | Lexer, parser and simulator for DFAs, NFAs and PDAs, built as a team | Racket, Docker |
+| [TRASHI](https://github.com/jorgenavarro13/IoT-) | Smart waste bins with networked sensors and a [REST API](https://github.com/jorgenavarro13/API_IOT) | C++, ESP8266, Node.js, MySQL |
+| [LARC line follower](https://github.com/jorgenavarro13/line_follower_LARC_Competition_2025) | Autonomous robot with multiple driving modes | C++, ESP32 |
+| [Genomic Analysis](https://github.com/jorgenavarro13/GenomicAnalysis) | Web tool for searching and comparing genetic sequences, built with teammates | C++, JavaScript |
 
-### 🏎 LARC Line Follower 2025
-> Robot seguidor de línea en competencia internacional LARC 2025
+## 🛠 Tech Stack
+
+**Languages**
 
 <p>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Competition-LARC_2025-gold?style=flat-square"/>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL"/>
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge" alt="C#"/>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"/>
+  <img src="https://img.shields.io/badge/Racket-9F1D20?style=for-the-badge&logo=racket&logoColor=white" alt="Racket"/>
 </p>
 
-[![LARC Repo](https://img.shields.io/badge/Ver_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jorgenavarro13/line_follower_LARC_Competition_2025)
+**Embedded**
 
----
+<p>
+  <img src="https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white" alt="Qt"/>
+  <img src="https://img.shields.io/badge/CAN_bus-555555?style=flat-square" alt="CAN bus"/>
+  <img src="https://img.shields.io/badge/MATLAB%2FSimulink-0076A8?style=flat-square" alt="MATLAB/Simulink"/>
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32"/>
+  <img src="https://img.shields.io/badge/ESP8266-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP8266"/>
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"/>
+</p>
 
-## 🐍 Serpiente de Contribuciones
+**Web and backend**
+
+<p>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+</p>
+
+**Data**
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB"/>
+</p>
+
+**Tools**
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white" alt="CMake"/>
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+</p>
+
+## 📈 Activity
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jorgenavarro13&theme=vue_dark" alt="Jorge Navarro's GitHub contribution summary" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/JorgeNavarro" alt="Jorge Navarro's LeetCode stats" />
+</p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" 
-          srcset="https://raw.githubusercontent.com/jorgenavarro13/jorgenavarro13/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/jorgenavarro13/jorgenavarro13/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jorgenavarro13/jorgenavarro13/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/jorgenavarro13/jorgenavarro13/output/github-contribution-grid-snake.svg" alt="Animated snake crossing the GitHub contribution grid" />
 </picture>
-
----
-
-## 📈 Mi Actividad en GitHub
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jorgenavarro13&theme=vue_dark" alt="Resumen del perfil de GitHub de Jorge Navarro" width="100%" />
-</p>
-
-| Estadísticas Generales | Racha de Contribuciones |
-| :---: | :---: |
-| <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jorgenavarro13&theme=vue_dark" alt="Estadísticas de GitHub de Jorge Navarro" /> | <img src="https://streak-stats.demolab.com/?user=jorgenavarro13&theme=dark&hide_border=true" alt="Racha de contribuciones de Jorge Navarro" /> |
-
-| Lenguajes por Repositorio | Lenguajes Más Usados (por commits) |
-| :---: | :---: |
-| <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jorgenavarro13&theme=vue_dark" alt="Lenguajes por repositorio de Jorge Navarro" /> | <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jorgenavarro13&theme=vue_dark" alt="Lenguajes más usados por commits de Jorge Navarro" /> |
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=jorgenavarro13&theme=vue_dark&utcOffset=-6" alt="Horario productivo de Jorge Navarro (UTC-6, Monterrey)" width="65%" />
-</p>
-
----
-![Leetcode Stats](https://leetcard.jacoblin.cool/JorgeNavarro)
-
-## 📬 Contacto
-
-<div align="left">
-    
-  <a href="https://www.instagram.com/jorge.arturo_mont/" target="_blank">
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-
-  <a href="mailto:jorge.85navarro@gmail.com" target="_blank">
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  
-  <a href="https://www.linkedin.com/in/jorge-arturo-montiel-navarro" target="_blank">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-</div>
-
-<br/>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=jorgenavarro13&label=Visitas+al+perfil&color=0e75b6&style=flat" alt="Contador de visitas"/>
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/>
-
